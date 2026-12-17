@@ -5,7 +5,7 @@ from pymongo import MongoClient
 
 load_dotenv() 
 
-mongo_client = MongoClient(os.getenv("MONGODB_URL")) 
+mongo_client = MongoClient(os.getenv("MONGODB_URI")) 
 db = mongo_client["gemini_rag_db"]
 document_chunks = db["rag_chunks"]
 
